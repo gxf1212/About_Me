@@ -1,0 +1,171 @@
+# -*- mode: gitignore; default-glob: true -*-
+# .gitignore for Academic Portfolio Repository
+
+## --------------
+## Byte-compiled / optimized / DLL files
+## --------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+## --------------
+## C extensions
+## --------------
+*.so
+
+## --------------
+## Distribution / packaging
+## --------------
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+## --------------
+## PyInstaller
+## --------------
+*.manifest
+*.spec
+
+## --------------
+## Installer logs
+## --------------
+pip-log.txt
+pip-delete-this-directory.txt
+
+## --------------
+## Unit test / coverage reports
+## --------------
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+## --------------
+## Environments
+## --------------
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+## --------------
+## IDE / Editor directories
+## --------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-worktext
+
+## --------------
+## OS-generated files
+## --------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+## --------------
+## User-specific files
+## --------------
+*.log
+local_settings.py
+
+## --------------
+## Large data files (uncomment if needed)
+## --------------
+# *.csv
+# *.json
+# *.xml
+# *.pkl
+# *.hdf5
+# *.parquet
+# *.tar.gz
+# *.zip
+
+## --------------
+## Temporary files
+## --------------
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+## --------------
+## LaTeX compilation artifacts
+## --------------
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.pdfsync
+*.ps
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.ptc
+*.maf
+*.mtc*
+*.mtc0
+*.figure/
+
+## --------------
+## Bibliography temporary files
+## --------------
+*.blg
+*.brf
+
+## --------------
+# Unused drafts or sensitive files (add specific files if needed)
+## --------------
+# drafts/
+# private/

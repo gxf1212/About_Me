@@ -1,0 +1,190 @@
+%---------------------------------------------------------------------------------------------------
+
+%---------------------------------------------------------------------------------------------------
+%
+%	Edited by: Copyright (c) 2016 Jakub Kúdela
+%   Based on: Copyright (c) 2015 Jan Küster
+%
+%	The MIT License (MIT)
+%
+%	Permission is hereby granted, free of charge, to any person obtaining a copy
+%	of this software and associated documentation files (the "Software"), to deal
+%	in the Software without restriction, including without limitation the rights
+%	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%	copies of the Software, and to permit persons to whom the Software is
+%	furnished to do so, subject to the following conditions:
+%	
+%	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+%	IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+%	FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+%	AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+%	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+%	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+%	THE SOFTWARE.
+%
+%---------------------------------------------------------------------------------------------------
+
+
+%===================================================================================================
+%	DOCUMENT DEFINITION
+%===================================================================================================
+
+%we use article class because we want to fully customize the page and dont use a cv template
+\documentclass[10pt,a4paper]{article}	
+
+\input{settings}
+\usepackage{fontawesome}
+\newcommand{\web}[2]{\textcolor{sectcol}{\textbf{\underline{\href{#1}{#2}}}}}
+\usepackage{hyperref}
+% \definecolor{lhl}{RGB}{40,40,40}
+% \newcommand{\longhighlight}[1]{\textcolor{lhl}{\textbf{#1}}}
+
+%customize entries left, center and right
+\lhead{}
+\chead{\small{
+  Xufan Gao $\cdot$ 
+  \faEnvelope\ \textcolor{sectcol}{\href{mailto:gxf1212@stu.xjtu.edu.cn}{gxf1212@stu.xjtu.edu.cn}} $\cdot$
+  \faPhone\ +86 156\ 9105\ 3336 $\cdot$ 
+  \faGithub\ \textcolor{sectcol}{\href{https://github.com/gxf1212}{GitHub}} %$\cdot$ \textcolor{sectcol}{\href{https://gitee.com/gxf1212/information-display}{Gitee}}
+}}
+\rhead{}
+
+%===================================================================================================
+%	DOCUMENT CONTENT
+%===================================================================================================
+\title{resume}
+\begin{document}
+
+% use our custom fancy header definitions
+\pagestyle{fancy}	
+
+%---------------------------------------------------------------------------------------------------
+%	TITLE HEADLINE
+%---------------------------------------------------------------------------------------------------
+
+\vspace{-20pt}
+
+% use this for single words, e.g. CV or RESUME etc.
+\hspace{-0.25\linewidth}\colorbox{bgcol}{
+  \makebox[1.5\linewidth][c]{
+    \HUGE{\textcolor{white}{\textsc{Xufan Gao}}} 
+    \textcolor{sectcol}{\rule[-1mm]{1mm}{0.9cm}} 
+    \HUGE{\textcolor{white}{\textsc{CV}}} %Curriculum Vitae
+  }
+}
+
+%---------------------------------------------------------------------------------------------------
+%	HEADER IMAGE
+%---------------------------------------------------------------------------------------------------
+
+\begin{figure}[H]
+\begin{flushright}
+  \includegraphics[width=0.16\linewidth]{picture.jpg}
+\end{flushright}
+\end{figure}
+
+%---------------------------------------------------------------------------------------------------
+%	META SECTION
+%---------------------------------------------------------------------------------------------------
+
+\vspace{-115pt}
+% \faUniversity
+
+% do not highlight!
+\begin{tabular*}{1\textwidth}{p{2.4cm} p{11cm}}
+\metasection{Status:}{Junior student, Xi'an Jiaotong University, China}
+\metasection{Major:}{chemical biology, Honor Science Program (Zhufeng Project)}
+% \metasection{Grades:}{91.56/100 (GPA: 3.94/4.3), rank 2/29; CET-6: 602} 
+\metasection{Grades:}{(first 2 years) 91.96/100 (GPA: 3.96/4.3), rank 1/29; CET-6: 602} 
+% \metasection{Awards:}{2018/19\&2019/20 AY School-level First Class Scholarship and Outstanding Student; 2018/19 AY Sanbafule Second Class Scholarship} % \\[8pt] & % maybe also list as a cvsection
+\metasection{Interests:}{Molecular Simulation, Biophysics, Biochemistry, Deep Learning}
+\end{tabular*}
+
+%---------------------------------------------------------------------------------------------------
+%	SUMMARAY (optional)
+%---------------------------------------------------------------------------------------------------
+
+% \cvsection{Summary}
+
+% Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque gravida ligula sed rhoncus lobortis. Pellentesque sit amet sapien in neque cursus mollis. Nulla aliquet mauris ac enim fermentum tincidunt. Donec eu felis ut purus ullamcorper aliquet eget at lorem. Suspendisse vulputate mi libero, sit amet sollicitudin enim suscipit in. Curabitur laoreet sem ultrices, consequat neque sed, vulputate purus. Sed in.
+
+%===================================================================================================
+%	CV SECTIONS AND EVENTS (MAIN CONTENT)
+%===================================================================================================
+
+\cvsection{Research Experience and Competition}
+
+\cvevent{2021.1 - 2021.4}{Undergraduate Research Opportunity Program in Science}{Independent Executor}
+% \cvdetail{Title: Virtual Screening and Molecular Dynamics Study of Approved Drugs Targeting RRM I of the ALS-related Protein TDP-43}
+\cvdetail{Targeting RRM I of the ALS-related Protein TDP-43, I performed virtual screening on approved drugs, filtered them with drug-like properties and explored the binding free energy, conformational change on the protein and non-bonded interactions with the ligand through 50ns molecular dynamics simulation. Supervised by Prof. Song Jianxing.}
+\cvcode{Platform: Ubuntu 20.04/Fedora 33, Gromacs 2021, Pymol, Python, Shell. \web{https://gitee.com/gxf1212/information-display/raw/master/project_reports/report(NUS-UROPS).pdf}{The report.}}
+\vspace{-10pt}
+% 等nus成绩出来就把这的“supervised by”和评分放到底下exchange，这里放paper但省一行
+
+\cvevent{2020.8 - 2021.5}{Students' Innovative Entrepreneurial Training Program}{Province Level}
+\cvdetail{We integrate SNPs all over the genome to predict the risk of type 2 diabetes.} 
+\cvrole{In charge of deep learning model setup and programming (TensorFlow2).}
+
+\cvevent{2020.3 - 2020.11}{International Genetically Engineered Machine Competition}{Gold Medal}
+\cvdetail{We built models for 1) the growth of two microbes under resource limitation; 2) expression of a positive-regulated suicide gene; 3) expansion of bacterial colony. \web{https://2020.igem.org/Team:XJTU-China/Model}{Our website}\vspace{4pt}}
+\cvrole{The whole team also includes wet lab. I'm the \textbf{leader} of Mathematical Modeling, in charge of setup of all models, simulation, very detailed analysis and team management.\vspace{4pt}}
+% \cvdetail{The project also wins provincial first prize in the Challenge Cup}
+
+\cvevent{2020.3}{Mathematical Contest in Modelling, \web{http://www.mathmodels.org/Problems/2020/MCM-C/index.html}{Problem C (big data)}}{"Honorable Mentioned"}
+\cvrole{In charge of data processing (Excel), helping with models and writing, drawing figures and typesetting with \LaTeX}
+
+% Ongoing projects
+% \vspace{3pt}
+% \begin{tabular*}{1\textwidth}{p{3cm} p{15cm}}
+% \normalsize{\textcolor{sectcol}{Ongoing projects:}} & Exploring the effect of myricetin on the conformation of Dengue NS2B/NS3 protease (NUS) \\[8pt]
+% % & Virtual screening, 3D QSAR and molecular design of coumarin antimicrobial pesticides
+% \end{tabular*}
+
+%-------------------------------------------------
+\cvsection{Exchange Study}
+
+\cveventt{2021.1 - 2021.5}{Spring Semester Exchange Coursework Study}{National University of Singapore}
+\cvdetail{Courses: Molecular Biophysics, Organic Reaction Mechanisms,  Advanced UROPS. } %All get A?
+
+\cvevent{2019.7 - 2019.8}{International Undergraduate Summer Enrichment Program}{University of Alberta}
+\cvdetail{Summer school in applied Math (lectures \& culture experience)}
+
+% Education: Thesis: \cvdetail{Vestibulum Vel Lorem Ex Duis Varius Lorem Iaculis Laoreet Fringilla Nam Ex
+
+%-------------------------------------------------
+\cvsection{Awards}
+
+\cvevent{AY 18/19 \& 19/20}{First Class Scholarship; Outstanding Student}{Xi'an Jiaotong University}
+\cvevent{AY 18/19}{Sanbafule Second Class Scholarship}{A Social Scholarship}
+
+
+
+%-------------------------------------------------
+\cvsection{Miscellaneous Experiences}
+
+\cvevent{2019.9 - 2020.6}{Chief of Study Department, Academic Counseling Center}{Xi'an Jiaotong University}
+\cvdetail{A student organization in our college to help with others' schoolwork, write handbooks, hold study-related activities and lectures. I especially organized and participated in the writing and typesetting of over 10 \web{https://gitee.com/gxf1212/information-display/tree/master/learning_notes}{handbooks}, and also maintained \web{https://qyxf.site}{our website}. } 
+
+
+%---------------------------------------------------------------------------------------------------
+%	ARTIFICIAL FOOTER (fancy footer cannot exceed linewidth) 
+%---------------------------------------------------------------------------------------------------
+
+\null
+\vspace*{\fill} % ?
+\hspace{-0.25\linewidth}\colorbox{bgcol}{
+  \makebox[1.5\linewidth][c]{
+    \mystrut \small 
+    \textcolor{white}{\faHome\  No. 28, Xianningxi Road, Xi'an, Shaanxi, China, 710049
+    }
+%      $\cdot$ \textcolor{white}{
+%       \href{https://github.com/john-doe}
+%       {https://github.com/john-doe}
+%     }
+  }
+}
+
+%===================================================================================================
+%	DOCUMENT END
+%===================================================================================================
+\end{document}

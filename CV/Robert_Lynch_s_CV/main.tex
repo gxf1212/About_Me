@@ -1,0 +1,694 @@
+
+\documentclass[letterpaper,11pt]{article}
+
+
+
+
+	%Linux Libertine
+
+
+
+    
+\newlength{\outerbordwidth}
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+\usepackage{hyperref}
+\usepackage{xcolor}
+\hypersetup{
+    colorlinks=true,
+    linkcolor={red!50!black},
+    citecolor={blue!50!black},
+    urlcolor={blue!30!black}
+}
+
+  
+\usepackage{framed}
+%	\usepackage{times}
+\usepackage{libertine}
+\usepackage{tocloft}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage[utf8]{inputenc}
+\usepackage{tabularx}
+\usepackage{helvet}
+\title{LYNCH-CV}
+%-----------------------------------------------------------
+%Edit these values as you see fit
+
+\setlength{\outerbordwidth}{3pt}  % Width of border outside of title bars
+\definecolor{shadecolor}{gray}{0.75}  % Outer background color of title bars (0 = black, 1 = white)
+\definecolor{shadecolorB}{gray}{0.93}  % Inner background color of title bars
+
+
+%-----------------------------------------------------------
+%Margin setup
+
+\setlength{\evensidemargin}{-0.25in}
+\setlength{\headheight}{0in}
+\setlength{\headsep}{0in}
+\setlength{\oddsidemargin}{-0.25in}
+\setlength{\paperheight}{11in}
+\setlength{\paperwidth}{8.5in}
+\setlength{\tabcolsep}{0in}
+\setlength{\textheight}{9.5in}
+\setlength{\textwidth}{7in}
+\setlength{\topmargin}{-0.3in}
+\setlength{\topskip}{0in}
+\setlength{\voffset}{0.1in}
+\setlength{\headheight}{30pt} 
+
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{\vspace{8pt}
+  \parbox{\textwidth}{\setlength{\FrameSep}{\outerbordwidth}
+    \begin{shaded}
+\setlength{\fboxsep}{0pt}\framebox[\textwidth][l]{\setlength{\fboxsep}{4pt}\fcolorbox{shadecolorB}{shadecolorB}{\textbf{\sffamily{\mbox{~}\makebox[6.762in][l]{\large #1} \vphantom{p\^{E}}}}}}
+    \end{shaded}
+  }\vspace{-5pt}
+}
+\newcommand{\ressubheading}[4]{
+\begin{tabular*}{6.5in}{l@{\cftdotfill{\cftsecdotsep}\extracolsep{\fill}}r}
+		\textbf{#1} & #2 \\
+		\textit{#3} & \textit{#4} \\
+\end{tabular*}\vspace{-6pt}}
+%-----------------------------------------------------------
+
+ %   \usepackage{lmodern} 
+\usepackage[top=0.75in,bottom=0.75in,right=0.75in,left=0.75in,headheight=30pt,headsep=1cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage[english]{babel} % Required to compile in Windows
+\usepackage[letterspace=150]{microtype}
+\usepackage{fontspec}
+%\setlength{\headheight}{110pt} %%or
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+%\usepackage[headheight=500pt]{geometry}
+\pagestyle{fancy}
+%\lhead{Robert Lynch CV}
+\fancyhead[L]{Xufan Gao, Curriculum Vitae}
+%\fancyfoot[C]{Confidential}
+%\fancyfoot[C] {\thepage}
+ 
+\begin{document}
+
+%\chead{Lynch CV}
+
+
+\moveleft.5\hoffset\centerline{\LARGE\bf XUFAN GAO} % Your name at the top
+
+
+ 
+\moveleft.5\hoffset\centerline{\large School of Life Sciences, Zhejiang University, Hangzhou, China}
+\moveleft.5\hoffset\centerline{\large \href{mailto:gxf1212@zju.edu.cn}{gxf1212@zju.edu.cn} \;|\; \href{mailto:gaoxufan1212@gmail.com}{gaoxufan1212@gmail.com}}
+\moveleft.5\hoffset\centerline{\large \href{https://github.com/gxf1212}{github.com/gxf1212} \;|\; \href{https://scholar.google.com/citations?hl=en&user=f8pi1BUAAAAJ}{Google Scholar}}
+\moveleft.5\hoffset\centerline{\large \href{https://gxf1212.github.io/notes/}{gxf1212.github.io/notes}}
+%-----------------------------------------------------------  
+
+
+
+\vspace{3mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\resheading{EDUCATION}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{3mm}
+%\flushright{\textbf {}}
+\noindent {\textbf{Zhejiang University}\hfill Hangzhou, China\\
+\noindent{\quad}{\emph{Graduate Study, Biophysics}}\hfill 2022 -- Now\\
+\noindent{{\qquad}School of Life Sciences; Advisor: {\sl Prof. Ruhong Zhou}}\\
+
+\vspace{2mm}
+\noindent {\textbf{Xi'an Jiaotong University}\hfill Xi'an, China\\
+\noindent{\quad}{\emph{B.Sc. in Chemical Biology (interdisciplinary)}}\hfill 2018 -- 2022\\
+\noindent{{\qquad}Honor Science Program (Zhufeng Project)}}\\
+
+\vspace{2mm}
+\noindent {\textbf{National University of Singapore}\hfill Singapore\\
+\noindent{\quad}{\emph{Exchange Study (Coursework)}}\hfill 2021.01 -- 2021.05\\
+\noindent{{\qquad}Molecular Biophysics; Organic Reaction Mechanisms; Advanced UROPS}}\\
+
+\vspace{2mm}
+\noindent {\textbf{University of Alberta}\hfill Edmonton, Canada\\
+\noindent{\quad}{\emph{International Summer Enrichment Program}}\hfill 2019.07 -- 2019.08\\
+\noindent{{\qquad}Summer school in applied math}}\\
+
+\vspace{3mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\resheading{PUBLICATIONS}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{3mm}
+\center
+\large\textbf{Published}
+
+\begin{flushleft}
+{Wang, Y., Hu, J., \textbf{Gao, X.}, Cao, Y., Ye, S., Chen, C., Wang, L., Xu, H., Guo, M., Zhang, D., Zhou, R., Hua, Y., Zhao, Y. (2024). cAMP-independent DNA binding of the CRP family protein DdrI from \textit{Deinococcus radiodurans}. \textit{mBio}. DOI: 10.1128/mbio.01144-24.}
+\end{flushleft}
+\begin{flushleft}
+{Shi, Z., \textbf{Gao, X.}, Buratto, D., Zhou, R. (2025). SAGE: A Segment-Anchor-Guided Exploration Framework for the Optimization of CDK7 Inhibitors as Promising Cancer Therapy. \textit{J. Phys. Chem. B} 129, 8641--8651. DOI: 10.1021/acs.jpcb.5c02076.}
+\end{flushleft}
+
+\center
+\large\textbf{In Preparation / Ongoing}
+
+\begin{flushleft}
+{Feng, W., \textbf{Gao, X.} (co-first, 2nd), Ye, J., Li, S., Shao, S., Xiang, J., Piao, Y., Wei, Q., Tang, J., Zhou, Z., Shen, Y. (2025). Self-assembly and transdermal mechanism of HA/OPDEA nanogels. Manuscript in preparation.}
+\end{flushleft}
+\begin{flushleft}
+{Xu, J., Sun, L., \textbf{Gao, X.}, Liu, M., Yan, J., Li, G., Xu, J., Wu, Y., Liu, Y., Ding, W., Zhang, D., Guo, J., Jin, C., Benhamed, M., Zhou, R., Ding, Z., Zheng, S. (2025). Metal-ion sensing mechanism of PBL33/PSKR1 kinases. Manuscript submitted (Cell).}
+\end{flushleft}
+
+\center
+\large\textbf{Software \& IP}
+
+\begin{flushleft}
+{Physics- and Knowledge-Driven Tumor Neoantigen Design Platform (V1.0). Software copyright registration No. 2025SR1378910; Certificate No. 16035108 (China Copyright Protection Center), 2025.}
+\end{flushleft}
+\begin{flushleft}
+{\textbf{Gao, X.}, Shi, Z., Zhou, R. (2024). FEbuilder: A comprehensive webserver to streamline FEP simulation setup in drug discovery (poster). ACS poster presentation. \href{https://acs.digitellinc.com/p/s/febuilder-a-comprehensive-webserver-to-streamline-fep-simulation-setup-in-drug-discovery-poster-board-107-601529}{ACS poster link}; \href{https://zenodo.org/doi/10.5281/zenodo.17078485}{Zenodo: 10.5281/zenodo.17078485}.}
+\end{flushleft}
+
+\vspace{3mm}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\iffalse
+\resheading{PRESENTATIONS}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{3mm}
+\center
+\large\textbf{Conference Presentations}	
+    \vspace{-2pt}
+    
+    \begin{flushleft}
+Human Behavior and Evolution Society. {\textit {"Religious devotion and attendance at religious services affect in-group altruism and out-group hostility oppositely in rural Jamaica."}}June 2016, Vancouver, Canada.
+\end{flushleft}
+
+\begin{flushleft}
+American Society of Primatologists,  {\textit {"Quantity-quality tradeoffs over reproduction and lifespan in Iceland."} }June 2015, Bend, OR.
+\end{flushleft}
+
+\begin{flushleft}
+Human Behavior and Evolution Society,  {\textit {"Fitness Consequences of Spousal Relatedness in the Yanomamö."}} May, 2015, Columbia, MO.
+\end{flushleft}
+
+\begin{flushleft}
+Human Behavior and Evolution Society, {\textit {"Humor: In the Lab and on the Stage." }} July, 2013, Miami, FL. 
+\end{flushleft}
+
+\begin{flushleft}
+
+Human Behavior and Evolution Society, {\textit {"It’s funny because it’s true: Self-deception inhibits and implicit preferences augment humor appreciation."}} May, 2007. Williamsburg, VA. 
+ 
+
+\end{flushleft}
+
+\center
+\large\textbf{Invited Presentations}	
+    \vspace{-2pt}
+
+
+\begin{flushleft}
+Department of Biology, University of Missouri, {\textit {"The Evolution of Life History Traits in Iceland."}}  Ecology, Evolution and Behavior Fall Lecture Series, November, 2014. 
+\end{flushleft}
+
+\begin{flushleft}
+Department of Anthropology, Rutgers University, {\textit {"Self-deception and Humor."}}  Distinguished Lecture Series, October, 2013. 
+\end{flushleft}
+
+\begin{flushleft}
+Department of Anthropology, Rutgers University, {\textit {"The Evolution of Virulence."}} Seminar on Extinction, November, 2012. 
+\end{flushleft}
+
+\begin{flushleft}
+Department of Anthropology, Rutgers University, {\textit {“Sexually Antagonistic Genetic Effects.”}} Guest Lecture, September, 2009.
+\end{flushleft}   
+
+\begin{flushleft}
+Department of Ecology and Evolution, Rutgers University {\textit {"Evidence for Sexual Antagonistic Effects Found in Icelandic Population."}}
+Ecology and Evolution Spring Lecture Series, , May, 2008.
+\end{flushleft}
+
+\vspace{3mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\resheading{GRANTS AND AWARDS}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{3mm}
+\begin{flushleft}
+
+{National Science Foundation BCS, Cultural Anthropology (\$65,850) \cftdotfill{\cftdotsep}2015-2016}\\
+ \vspace{1mm}
+{Fulbright IIE Scholar Award (\$20,000) \cftdotfill{\cftdotsep} 2010-2011}\\
+\vspace{1mm}
+{Conference Travel Award, Rutgers University (\$750) \cftdotfill{\cftdotsep}2009}\\
+\vspace{1mm}
+{Award for Distinguished Contribution to Undergraduate Education, Rutgers University \cftdotfill{\cftdotsep}2009}\\
+\vspace{1mm}
+{Bigel Award, Rutgers University (\$1,000) \cftdotfill{\cftdotsep}2009}\\
+\vspace{1mm}
+{Center for Human Evolutionary Studies Research Grant, Rutgers University (\$2,000) \cftdotfill{\cftdotsep}2008}\\
+\vspace{1mm}
+{Special Opportunity Grant, Rutgers University Graduate School, Rutgers University (\$7,500) \cftdotfill{\cftdotsep}2007}\\
+\vspace{1mm}
+{Graduate Fellowship, Rutgers University (\$20,000 per semester) \cftdotfill{\cftdotsep}2005-2007}\\
+\vspace{1mm}
+        
+{Center for Human Evolutionary Studies Research Grant, Rutgers University (\$2,500) \cftdotfill{\cftdotsep}2006}\\
+	
+       
+
+ \end{flushleft}
+
+
+
+\vspace{3mm}
+\resheading{RESEARCH AND WORK EXPERIENCE}
+\vspace{3mm}
+\begin{flushleft}
+
+\textbf{University of Missouri}\hfill Columbia, MO\\
+
+\enspace\emph{Postdoctoral Fellowship, Cultural Anthropology}\hfill 2014-Present\\
+\vspace{0.5mm}
+\quad{Organize, manage and ultimately make public a large-scale demographic and
+ethnographic database of Yanomamö Indians collected over a 25 year period. Analyze database and synthesize results into
+publications.}\\
+\vspace{1mm}
+\emph{Academic advisor}: Napoleon Chagnon\\
+
+\end{flushleft}
+
+
+\begin{flushleft}
+
+\textbf{University of Missouri}\hfill Columbia, MO\\
+\enspace\emph{Amazon Mechanical Turk}\hfill 4/ 2016\\
+\quad{Collected data from a Qualtrics generated survey on explicit and implicit preferences offspring sex preferences from over 1,000 subjects  }\\
+\vspace{1mm}
+\emph{Academic advisor}: Napoleon Chagnon\\
+
+\end{flushleft}
+
+\begin{flushleft}
+
+\textbf{DeCode Genetics}\hfill Reykjavik, Iceland\\
+\enspace\emph{Dissertation Research}\hfill 9/2010 - 7/2011\\
+\quad{Used Íslendingabók (a genealogical database for the population of Iceland ranging from 871 A.D. to the present) to analyze the heritability of life history traits for dissertation research}\\
+
+\vspace{1mm}
+\emph{Supervisor}: Agnar Helgason\\
+
+\end{flushleft}
+
+
+\begin{flushleft}
+
+\textbf{Jamaican Symmetry Project}\hfill Southfield, Jamaica\\
+\enspace\emph{Field site manager}\hfill May 2010\\
+\quad{Collected data in the form of DNA, questionnaires, physical health and sprinting times from local subjects }\\
+
+\vspace{1mm}
+\emph{Project PI}: Robert Trivers\\
+
+\end{flushleft}
+	
+
+\begin{flushleft}
+
+\textbf{DeCode Genetics}\hfill Reykjavik, Iceland\\
+\enspace\emph{Pilot Study for Dissertation Research}\hfill October 2008\\
+\quad{Collected data in the form of questionnaires, physical health and sprinting times from local subjects }\\
+
+\vspace{1mm}
+\emph{Supervisor}: Agnar Helgason\\
+
+\end{flushleft}
+
+
+\begin{flushleft}
+
+\textbf{Family Court}\hfill  New Brunswick, NJ\\
+\enspace\emph{Independent Research}\hfill Spring, 2008\\
+\quad{Analyzed documents related to divorce and custody hearings concerning the nature of parental investment.
+Used findings in dissertation}\\
+
+
+\end{flushleft}
+
+\begin{flushleft}
+
+\textbf{Genetics Laboratory, Rutgers University}\hfill New Brunswick, NJ\\
+\enspace\emph{Lab Research}\hfill 9/ 2006 - 5/ 2008\\
+\quad{Worked to extract human DNA to supplement Dr. Robert Trivers’ Jamaican Symmetry Project. Used laboratory techniques to isolate and sequence areas of genome associated with digit ratios and Hox gene clusters }\\
+
+\vspace{1mm}
+\emph{Project PI}: Chi-hua Chiu\\
+
+\end{flushleft}
+
+\begin{flushleft}
+
+\textbf{The Jamaican Symmetry Project}\hfill Southfield, Jamaica \\
+\enspace\emph{Research assistant}\hfill 5/ 2007\\
+\quad{Collected DNA samples and digit ratio data from over 200 subjects }\\
+
+\vspace{1mm}
+\emph{Project PI}: Robert Trivers\\
+
+\end{flushleft}
+
+	
+\begin{flushleft}
+
+\textbf{Facial Coding}\hfill New Brunswick, NJ \\
+\enspace\emph{Independent research}\hfill 3/ 2006 - 10/ 2007\\
+\quad{Created and conducted a study on implicit preferences and humor appreciation using Facial Action Coding System (FACS)}\\
+
+
+\end{flushleft}
+
+
+\begin{flushleft}
+
+\textbf{The Jamaican Symmetry Project}\hfill Southfield, Jamaica \\
+\enspace\emph{Research assistant}\hfill 5/ 2006\\
+\quad{Supervised field site and data collection}\\
+
+\vspace{1mm}
+\emph{Project PI}: Robert Trivers\\
+\end{flushleft}
+
+\begin{flushleft}
+
+\textbf{The Jamaican Symmetry Project}\hfill Southfield, Jamaica \\
+\enspace\emph{Research assistant}\hfill 10/ 2005\\
+\quad{Collected anthropometric and symmetry data as part of the Jamaican Symmetry Project}\\
+
+\vspace{1mm}
+\emph{Project PI}: Robert Trivers\\
+\end{flushleft}
+
+\begin{flushleft}
+\textbf{American Stock Exchange}\hfill New York, NY \\
+\emph{Market maker and trader}\hfill 1993-2004\\
+\quad{Traded NYSE and NASDAQ options and equities for option trading companies}\\
+
+\vspace{1mm}
+\enspace\emph{Supervisor}: Brian Gerrity\\
+\end{flushleft}	  
+
+\vspace{3mm}
+
+\resheading{TEACHING EXPERIENCE}
+\vspace{3mm}
+\center\large\textbf{Instructor}\\	
+    \vspace{-2pt}
+
+\begin{flushleft}
+
+\textbf{University of Missouri}\\
+\textbf{Anthropology Department}\hfill Columbia, MO\\
+\vspace{1 mm}
+\emph{Graduate Seminar on Yanomamö marriage and kinship}\hfill Spring, 2015\\
+%\quad{Co-taught with Napoleon Chagnon}\\
+\vspace{1mm}
+
+\end{flushleft}
+
+\begin{flushleft}
+
+\textbf{William Patterson}\hfill Wayne, NJ \\
+\textbf{Anthropology Department}\hfill Spring, 2015\\
+\vspace{1 mm}
+\emph{Linguistic Anthropology}
+
+\vspace{1mm}
+
+\end{flushleft}
+
+ \begin{flushleft}
+
+\textbf{Rutgers University}\hfill New Brunswick, NJ \\
+\textbf{Anthropology Department}\hfill 2010-2014\\
+\vspace{1 mm}
+\emph{Social Evolution (3X),  Religion and Evolution (2X), Introduction to the 4 fields of Anthropology, Introduction to Human Evolution, Expository Writing}
+
+\vspace{1mm}
+
+\end{flushleft}
+
+
+
+\center
+\large\textbf{Teaching Assistant}\\	
+    \vspace{1 mm}
+    
+     \begin{flushleft}
+
+\textbf{Rutgers University}\hfill New Brunswick, NJ \\
+\textbf{Anthropology Department}\hfill 2007-2010\\
+\vspace{1 mm}
+\emph{Introduction to Human Evolution (2X), Social Evolution (2X), Extinction (2X), Introduction to Cultural Anthropology}
+
+\vspace{1mm}
+
+\end{flushleft}
+
+\center
+\large\textbf{Teaching K-12}	
+    \vspace{1 mm}
+    
+\begin{flushleft}
+
+\textbf{Educate LLC}\hfill Bronx, NY \\
+\textbf{Elementary school}\hfill 2004-2005\\
+\vspace{1 mm}
+\emph{Technology and math teacher}
+
+\vspace{1mm}
+
+\end{flushleft}
+
+\begin{flushleft}
+
+\textbf{Educate for America}\hfill Ko\v{s}ice, Slovakia \\
+\textbf{Secondary school}\hfill 1992-1993\\
+\vspace{1 mm}
+\emph{English as a second language}
+
+\vspace{1mm}
+
+\end{flushleft}
+
+\vspace{3mm}
+\resheading{SYNERGISTIC ACTIVITIES}
+\vspace{3mm}
+      
+\textbf{Human Behavior and Evolution Society planning committee}\hfill 2014-2015\\
+ \vspace{1mm}  
+ \begin{flushleft}
+\textbf{Pelham School Board in Westchester, NY} \hfill 2005-2014  \\
+\quad \textit {-Developed the primary school science curriculum through writing lectures and creating games that encourage a deeper understanding of biology and evolution.}  \\
+\end{flushleft}
+
+\begin{flushleft}
+\vspace{1mm} 
+\textbf{President Anthropology Graduate Student Association Rutgers University} \hfill   2006-2007\\ 
+\vspace{2mm}
+\end{flushleft}
+
+\begin{flushleft}
+\textbf{Journal Reviewer} \hfill  2010-present\\
+ \vspace{1mm}    
+\quad \textit {-Proceedings B, Journal of Evolutionary Psychology,  Evolutionary Psychology, Journal of Social, Evolutionary and Cultural Psychology, Evolution and Human Behavior and Personality and Individual Differences}
+
+ \end{flushleft} 
+
+\vspace{3mm}
+
+\resheading{PROFESSIONAL MEMBERSHIPS}
+\vspace{3mm}
+\begin{flushleft}
+\textbf{Human Behavior and Evolution Society}\\ 
+\vspace{1mm} 
+\textbf{American Anthropological Association}\\ 
+\vspace{1mm} 
+\textbf{American Society of Primatologists}\\
+\vspace{1mm} 
+\textbf{Society for Evolutionary Analysis and Law}\\
+ \end{flushleft}
+ 
+ \vspace{3mm}
+ 
+\resheading{TECHNICAL}
+\vspace{3mm}
+\begin{flushleft}
+\textbf {Programming}
+	
+{\textsf{R}, Visual basic, \textsf{R} markdown and \LaTeX}
+		
+%\vspace{0.5 mm}
+\end{flushleft}
+\begin{flushleft}
+\textbf {Statistical software}
+
+
+{\textsf{R}, SPSS, SAS}
+\end{flushleft}		
+	
+%\vspace{0.5 mm}
+
+\begin{flushleft}
+\textbf {Database Management}
+
+{MS Access, MS Excel, SQL}	
+\end{flushleft}	
+
+%\vspace{0.5 mm}
+
+\begin{flushleft}
+
+\textbf {Research Software and Skills}
+
+	
+{Certified in the Facial Action Coding System (FACS), Qualtrics, Amazon Mechanical Turk}
+	
+\end{flushleft}
+
+\vspace{3mm}
+
+\resheading{POPULAR PRESS}
+\vspace{3mm}
+
+\begin{flushleft}
+ \textbf{The Nation}\hfill   September 26, 2016\\
+ {"Have you ever seen Donald Trump laugh ?"} \\
+ \href{https://www.thenation.com/article/have-you-ever-seen-donald-trump-laugh/}{(https://www.thenation.com/article/have-you-ever-seen-donald-trump-laugh/)}
+
+
+\end{flushleft}
+
+\begin{flushleft}
+\textbf {National Public Radio:“The Hidden Brain"}\hfill December 8, 2015 \\
+{"How what makes you laugh and cringe reveals your hidden biases"}\\
+ \href{http://www.npr.org/2015/12/08/458307977/how-what-makes-you-laugh-and-cringe-reveals-your-hidden-biases}{(http://www.npr.org/2015/12/08/458307977/how-what-makes-you-laugh-and-cringe-reveals-your-hidden-biases)} \\
+
+\end{flushleft}
+
+\begin{flushleft}
+\textbf {PBS NOVA: “The Secret Lives of Scientists”}\hfill October, 2014 \\
+{"Evolutionary Anthropologist/Stand-up Comedian"} \\
+ \href{http://www.pbs.org/wgbh/nova/secretlife/scientists/robert-lynch/}{(www.pbs.org/wgbh/nova/secretlife/scientists/robert-lynch/)}
+\end{flushleft}
+
+
+
+
+\begin{flushleft}
+ \textbf{Deadspin Interview}\hfill August 16, 2012\\
+ {"This Man Is A Stand-up Comedian And An Evolutionary Anthropologist Studying The Science Of Funny. Ask Him About Jokes.”}\\
+ \href{http://deadspin.com/5935349/an-evolutionary-anthropologist-who-studies-comedy-is-here-to-answer-your-questions?tag=yakspin}{(http://deadspin.com/5935349/an-evolutionary-anthropologist-who-studies-comedy-is-here-to-answer-your-questions?tag=yakspin)}
+\end{flushleft}
+
+
+\begin{flushleft}
+ \textbf {NPR Morning Edition}\hfill August 6, 2012\\
+ {"An anthropologist walks into a bar"}
+
+\href{http://www.npr.org/blogs/health/2012/08/06/157592468/an-anthropologist-walks-into-a-bar-and-asks- why-is-this-joke-funny}{(http://www.npr.org/blogs/health/2012/08/06/157592468/an-anthropologist-walks-into-a-bar-and-asks- why-is-this-joke-funny)}
+\end{flushleft}
+
+\begin{flushleft}
+\textbf{Wall Street Journal}\hfill May 18, 2012\\
+ {"Week in Ideas”} \\
+ \href{http://online.wsj.com/article/SB10001424052702303360504577410613087073528.html?mod=googlenew s_wsj}{(www.wsj.com/articles/SB10001424052702303360504577410613087073528)}
+\end{flushleft}
+
+
+\begin{flushleft}
+ \textbf{Psychology Today}\hfill January 1, 20010\\
+ {"Bias: Funny because it's true”}\\
+ \href{http://www.psychologytoday.com/articles/201002/bias-funny-because-its-true}{(http://www.psychologytoday.com/articles/201002/bias-funny-because-its-true)}\\
+
+\end{flushleft}
+
+\begin{flushleft}
+ \textbf{Scientific American}\hfill October 13, 2009\\
+ {"It's funny because it's true"}
+\href{http://www.scientificamerican.com/podcast/episode.cfm?id=its-funny-because-its-true-09-10-13}
+ {(http://www.scientificamerican.com/podcast/episode.cfm?id=its-funny-because-its-true-09-10-13)}
+ \\
+
+\end{flushleft}
+
+
+
+\begin{flushleft}
+\textbf{Multiple stand-up comedy routines at Gotham Comedy Club and the Metropolitan Room}
+*Available upon request
+\end{flushleft}
+
+\vspace{3mm}
+
+\resheading{REFERENCES}
+\vspace{3mm}
+\begin{flushleft}
+
+\textbf {\Large Robert Trivers}\\
+Professor, Rutgers University\\
+Ruth Adams Building, 3rd floor\\
+131 George Street\\
+New Brunswick, NJ 08901-1414\\
+\vspace{1mm}
+Email:  \textit {trivers@rci.rutgers.edu}\\ 
+OR textit{trivers.85FCAA6C60@interfolio.com} (for a generic letter stored at Interfolio)\\
+Tel\#: 876-366-4736\\
+
+\end{flushleft}
+
+\begin{flushleft}
+
+\vspace{3mm}
+\textbf{\Large Lee Cronk}\\
+Professor, Rutgers University\\
+Ruth Adams Building, 3rd floor\\
+131 George Street\\
+New Brunswick, NJ 08901-1414\\
+\vspace{1mm}
+Email: \textit {lcronk@anthropology.rutgers.edu}\\
+Tel\# 908-646-5153\\
+
+\end{flushleft}
+
+\begin{flushleft}
+
+\vspace{3mm}
+\textbf{\Large Napoleon Chagnon}\\
+Professor, University of Missouri\\
+112 Swallow Hall\\
+Columbia, MO 65211\\
+\vspace{1mm}
+Email: \textit {chagnonn@missouri.edu}\\
+Tel\# 231-631-4871
+\vspace{2mm}
+
+
+
+**My post-doctoral advisor, Napoleon Chagnon, is currently in poor health.  In case he cannot be reached please contact: 
+
+\end{flushleft}
+
+\begin{flushleft}
+
+\vspace{3mm}
+\textbf {\Large Mark Flinn}\\
+Professor, University of Missouri\\
+112 Swallow Hall\\
+Columbia, MO 65211\\
+\vspace{1mm}
+Email: \textit{flinnm@missouri.edu}\\
+Tel\# 573-268-7532
+
+\end{flushleft}
+
+\fi
+\end{document}
