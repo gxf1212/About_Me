@@ -12,7 +12,7 @@ a github.com/gxf1212 ŵ Google Scholar
 
 我是高旭帆 (Xufan Gao)，一名专注于**计算生物物理与药物设计**的研究者。我的核心工作是通过多尺度分子模拟、增强采样、计算化学、机器学习以及软件开发等手段，解决从基础分子机制到转化医学应用中的关键科学问题。
 
-我的定位不仅是计算工具的使用者，更是**计算方案的设计者和开发者**。我致力于搭建高效、鲁棒的计算工作流，并通过开发自动化工具（如 FEbuilder）和通用型软件库（如 PolyglotMol），解决当前计算化学与AI药物设计领域的效率瓶颈和工具碎片化问题，赋能更快速、更智能的分子发现与设计。
+我的定位不仅是计算工具的使用者，更是**计算方案的设计者和开发者**。我致力于搭建高效、鲁棒的计算工作流，并通过开发自动化工具（如 FEbuilder）和通用型软件库（如 MolBlender），解决当前计算化学与AI药物设计领域的效率瓶颈和工具碎片化问题，赋能更快速、更智能的分子发现与设计。
 
 ### 核心计算技术
 
@@ -28,7 +28,7 @@ a github.com/gxf1212 ŵ Google Scholar
     * **应用:** 成功应用于靶向 CDK7 的小分子抑制剂和靶向 SIRPα 的多肽抑制剂的理性设计；构建了预测纳米载体细胞穿透效率的QSAR模型。
 * **软件开发与工作流自动化:**
     * **技术栈:** 精通 Python 及其科学计算生态 (NumPy, Pandas, Scikit-learn)；具备从API设计、模块化架构到命令行界面 (CLI) 开发的完整软件工程能力。
-    * **项目:** 主导开发了 **PolyglotMol** 和 **FEbuilder** 两个关键项目，详见下文。
+    * **项目:** 主导开发了 **MolBlender** 和 **FEbuilder** 两个关键项目，详见下文。
 * **生物信息学与数据分析:**
     * **技术栈:** 熟练使用 VMD, ChimeraX, MDAnalysis, CPPTRAJ 等工具进行轨迹处理和结构分析；运用 Python 脚本进行数据挖掘、统计分析和高质量科学可视化。
 
@@ -36,13 +36,13 @@ a github.com/gxf1212 ŵ Google Scholar
 
 #### 1. 计算工具与软件开发
 
-* **PolyglotMol: 通用多模态分子表示生成器**
+* **MolBlender: 通用多模态分子表示生成器**
     * **科学问题:** 当前分子表示工具生态碎片化，API不统一、数据流不兼容，阻碍了多模态模型的开发和不同表示方法的比较。
-    * **个人贡献:** 作为核心开发者，我设计并实现了 PolyglotMol 的整体架构。这是一个提供统一 Python API 和 CLI 的通用分子表示生成库，涵盖了从**序列(1D)、拓扑(2D)、空间(3D)到时间(4D)** 的表示。它整合了 RDKit, DeepChem, CDK, Uni-Mol, ESM 等多种后端，内置了高效的数据处理、并行计算、智能依赖管理和机器学习工具集，旨在为化学信息学和AI工作流提供“一次编写，随处特征化”的流畅体验。
-    * PolyglotMol delivers the most comprehensive, highly unified machine learning screening framework for molecular AI, integrating over 200 representations through a unified API across diverse modalities: sequential (SMILES/SELFIES strings; advanced language model embeddings), descriptors, molecular fingerprints, spatial (UniMol embeddings, coulomb matrices), image (2D/3D molecular depictions), molecular graph, and protein-ligand interactions (PLIF, TopologyNet). For proteins, we leverage cutting-edge language model embeddings from ESM-2/ProtT5 and so on.
+    * **个人贡献:** 作为核心开发者，我设计并实现了 MolBlender 的整体架构。这是一个提供统一 Python API 和 CLI 的通用分子表示生成库，涵盖了从**序列(1D)、拓扑(2D)、空间(3D)到时间(4D)** 的表示。它整合了 RDKit, DeepChem, CDK, Uni-Mol, ESM 等多种后端，内置了高效的数据处理、并行计算、智能依赖管理和机器学习工具集，旨在为化学信息学和AI工作流提供“一次编写，随处特征化”的流畅体验。
+    * MolBlender delivers the most comprehensive, highly unified machine learning screening framework for molecular AI, integrating over 200 representations through a unified API across diverse modalities: sequential (SMILES/SELFIES strings; advanced language model embeddings), descriptors, molecular fingerprints, spatial (UniMol embeddings, coulomb matrices), image (2D/3D molecular depictions), molecular graph, and protein-ligand interactions (PLIF, TopologyNet). For proteins, we leverage cutting-edge language model embeddings from ESM-2/ProtT5 and so on.
 * We automatically apply representation-model matching: vector data with traditional ML (RandomForest, XGBoost, SVM, etc.), strings with transformers, matrices/images with CNNs. Advanced parallel processing leverages multi-core CPU parallelization for lightweight combinations and GPU acceleration for deep learning architectures, achieving over 200% workflow acceleration.
     * The automated screening engine evaluates thousands of representation-model combinations, storing results in SQLite databases for reproducibility. Our interactive dashboard provides diverse visualizations including performance landscapes, similarity networks, confidence intervals, and automated recommendations with one-click report generation.
-    * PolyglotMol democratizes molecular AI access through this open-source framework, enabling experimental researchers with limited datasets to leverage advanced ML while eliminating technical barriers. This establishes robust foundations for virtual screening and active learning workflows, positioning computational drug discovery for broader pharmaceutical adoption.
+    * MolBlender democratizes molecular AI access through this open-source framework, enabling experimental researchers with limited datasets to leverage advanced ML while eliminating technical barriers. This establishes robust foundations for virtual screening and active learning workflows, positioning computational drug discovery for broader pharmaceutical adoption.
 * **FEbuilder: 自动化FEP模拟设置平台**
     * **科学问题:** FEP计算虽然精确，但其模拟体系的搭建（尤其是杂合拓扑构建）过程繁琐、耗时且易错，是药物设计流程中的主要瓶颈。
     * **个人贡献:** 我独立开发了 FEbuilder，一个开源的Web服务器和后端工具，用于**自动化FEP模拟的设置流程**。它通过基于距离和力场参数的原子匹配算法，能够快速、准确地构建杂合拓扑，并生成适用于 NAMD/CHARMM 的模拟输入文件，极大地提升了RBFE计算的通量和效率。
@@ -92,6 +92,36 @@ a github.com/gxf1212 ŵ Google Scholar
     - E:\graduate_study\research\PBL33-Fe3-MD-analysis\manuscript\submission\Manuscript_cell.pdf，已经是Cell在投了
 
 
+
+### 最新成果 (2026)
+
+#### 1. PRISM: 高通量模拟基础设施
+- **论文**: PRISM: A High-Throughput Simulation Infrastructure for CADD Agents
+- **状态**: bioRxiv 预印本 (2026)
+- **DOI**: 10.64898/2026.04.02.716083
+- **作者**: Zhaoqi Shi, Xufan Gao (co-first author), Mingyu Xu, et al.
+- **说明**: 浙江大学定量生物中心、哥伦比亚大学合作项目
+- **文件**: `my_publications/`
+
+#### 2. IMPULSE 软件系列
+- **全称**: Integrated Molecular Polymer Understanding and Lipid System Exploration
+- **模块1**: IMPULSE: Polymer Self-Assembly Molecular Dynamics Analysis Software (V1.0)
+  - 软著申请号: 2026R11L0965880
+  - 状态: 正在申请中 (2026)
+  - 文件: `E:\graduate_study\research\NanoMedicine\Polymer_HA_OP_SYQ\software-copyright\self_assembly\IMPULSE自组装模块软著材料\2026.4软著\2026R11L0965880申请表.pdf`
+  
+- **模块2**: IMPULSE: Self-Assembly Rheology Module (V1.0)
+  - 软著申请号: 2026R11L0967927
+  - 状态: 正在申请中 (2026)
+  - 文件: `E:\graduate_study\research\NanoMedicine\Polymer_HA_OP_SYQ\software-copyright\self_assembly\IMPULSE自组装模块软著材料\2026.4软著\2026R11L0967927申请表.pdf`
+
+#### 3. 聚合物膜亲和力预测专利
+- **题目**: A method for predicting membrane affinity of zwitterionic polymer monomers based on molecular dynamics and machine learning
+- **专利申请号**: 202610463008.4
+- **申请人**: 浙江大学
+- **发明人**: 高旭帆, 蒋杨伟, 杨再兴, 周如鸿
+- **状态**: 初步审查合格，进入公布准备程序 (2026-05-12)
+- **文件**: `E:\graduate_study\research\NanoMedicine\Polymer_HA_OP_SYQ\patent\202610463008.4发明专利申请初步审查合格通知书.pdf`
 
 
 

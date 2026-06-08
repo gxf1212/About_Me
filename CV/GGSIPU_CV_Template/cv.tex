@@ -146,15 +146,15 @@
 %-------------------------------------------
 %%%%%%  CV STARTS HERE  %%%%%%%%%%%
 %%%%%% DEFINE ELEMENTS HERE %%%%%%%
-\newcommand{\name}{First Name Last Name} % Your Name
-\newcommand{\course}{Bachelor of Technology} % Your Course
-\newcommand{\roll}{Your Roll No} % Your Roll No.
-\newcommand{\phone}{Your Phone Number} % Your Phone Number
-\newcommand{\emaila}{your email} %Email 1
-\newcommand{\emailb}{your email} %Email 2
-\newcommand{\github}{your GitHub link} %Github
+\newcommand{\name}{Xufan Gao} % Your Name
+\newcommand{\course}{Graduate Student (Biophysics)} % Your Course
+\newcommand{\roll}{} % Your Roll No.
+\newcommand{\phone}{} % Your Phone Number
+\newcommand{\emaila}{gxf1212@zju.edu.cn} %Email 1
+\newcommand{\emailb}{gaoxufan1212@gmail.com} %Email 2
+\newcommand{\github}{gxf1212} %Github
 %\newcommand{\website}{https://www.yourwebsite.com} %Website
-\newcommand{\linkedin}{your linkedIn link} %linkedin
+\newcommand{\linkedin}{} %linkedin
 
 
 
@@ -163,16 +163,16 @@
 \fontfamily{cmr}\selectfont
 %----------HEADING-----------------
 \parbox{2.35cm}{%
-
-\includegraphics[width=2cm,clip]{GGSIU_logo.png}
-
+\includegraphics[width=2cm,clip]{zju.jpg}
 }\parbox{\dimexpr\linewidth-2.8cm\relax}{
 \begin{tabularx}{\linewidth}{L r}
-  \textbf{\LARGE \name} & +91-\phone\\
-  
-  \course &  \href{mailto:\emailb}{\emailb}\\
-   {in Chemical Engineering} &  \href{https://github.com/\github}{GitHub} \\ %$|$ \href{\website}{Website}\\
-  {Guru Gobind Singh Indraprastha University, New Delhi} & \href{https://www.linkedin.com/in/\linkedin/}{LinkedIn}
+  \textbf{\LARGE \name} & \includegraphics[width=2.4cm]{photo}\\
+  \course &  \href{mailto:\emaila}{\emaila}\\
+  {School of Life Sciences, Zhejiang University} &  \href{mailto:\emailb}{\emailb}\\
+  {Hangzhou, China} &  \href{https://github.com/\github}{GitHub}\\
+  { } & \href{https://scholar.google.com/citations?hl=en\&user=f8pi1BUAAAAJ}{Google Scholar}\\
+  { } & \href{https://gxf1212.github.io/notes/}{gxf1212.github.io/notes}\\
+  { } & \href{https://space.bilibili.com/441196634}{Bilibili} \\
 \end{tabularx}
 }
 
@@ -191,39 +191,55 @@ This CV is automatically generated and deployed using the \href{https://github.c
   \hline
   \textbf{Year} & \textbf{Degree/Certificate} & \textbf{Institute} & \textbf{CGPA/Percentage} \\
   \hline
-  2019-2023 & B.Tech Chemical Engineering & Guru Gobind Singh Indraprastha University & 7.96\\
- 
+  2022--Now & Graduate Study (Biophysics) & Zhejiang University & --\\
   \hline
-  2018 & CBSE(XII) & Modern School, New Delhi & 90.4\% \\
+  2018--2022 & B.Sc. Chemical Biology (interdisciplinary) & Xi'an Jiaotong University & --\\
   \hline
-  2016 & CBSE(X) & Modern School, New Delhi & 9.2 \\
+  2021.01--2021.05 & Exchange Study (Coursework) & National University of Singapore & --\\
+  \hline
+  2019.07--2019.08 & International Summer Program & University of Alberta & --\\
   \hline
 \end{tabularx}}
 \vspace{-1mm}
+
+%-----------PUBLICATIONS-----------------
+\section{\textbf{Publications}}
+\resumeSubHeadingListStart
+\resumePOR{\textbf{Journal Articles}}{}{ }
+\resumeItemListStart
+  \item {Wang, Y., Hu, J., \textbf{Gao, X.}, et al. (2024). cAMP-independent DNA binding of the CRP family protein DdrI from \textit{Deinococcus radiodurans}. \textit{mBio}. DOI: 10.1128/mbio.01144-24.}
+  \item {Shi, Z., \textbf{Gao, X.}, Buratto, D., Zhou, R. (2025). SAGE: A Segment-Anchor-Guided Exploration Framework for the Optimization of CDK7 Inhibitors as Promising Cancer Therapy. \textit{J. Phys. Chem. B} 129, 8641--8651. DOI: 10.1021/acs.jpcb.5c02076.}
+\resumeItemListEnd
+\resumePOR{\textbf{In Preparation / Ongoing}}{}{ }
+\resumeItemListStart
+  \item {Feng, W., \textbf{Gao, X.} (co-first, 2nd), Ye, J., et al. Self-assembly and transdermal mechanism of HA/OPDEA nanogels. Manuscript in preparation.}
+  \item {Xu, J., Sun, L., \textbf{Gao, X.}, et al. Metal-ion sensing mechanism of PBL33/PSKR1 kinases. Manuscript submitted (Cell).}
+\resumeItemListEnd
+\resumePOR{\textbf{Software \& IP}}{}{ }
+\resumeItemListStart
+  \item {Physics- and Knowledge-Driven Tumor Neoantigen Design Platform (V1.0). Software copyright registration No. 2025SR1378910; Certificate No. 16035108 (China Copyright Protection Center), 2025.}
+  \item {\textbf{Gao, X.}, Shi, Z., Zhou, R. FEbuilder: A comprehensive webserver to streamline FEP simulation setup in drug discovery (poster). ACS poster presentation. \href{https://acs.digitellinc.com/p/s/febuilder-a-comprehensive-webserver-to-streamline-fep-simulation-setup-in-drug-discovery-poster-board-107-601529}{ACS poster link}; \href{https://zenodo.org/doi/10.5281/zenodo.17078485}{Zenodo: 10.5281/zenodo.17078485}.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------------
 \section{\textbf{Experience}}
   \resumeSubHeadingListStart
 
     \resumeSubheading
-      {Company Name}{Location}
-      {Position}{June 2021 - July 2021}
+      {Zhejiang University}{Hangzhou, China}
+      {Graduate Researcher}{2022 -- Now}
       \resumeItemListStart
-        \item {About work}
-        \item {About Work}
+        \item {Computational biophysics and drug design: MD, enhanced sampling, free-energy calculations, and workflow automation.}
+        \item {Mechanistic studies on enzymes, protein--metal binding, and biomolecular interactions.}
       \resumeItemListEnd
     
-%    \vspace{-1mm}
-%    \resumeSubheading
-%      {Company Name}{Location}
-%      {Position}{June 2021 - July 2021}
-%      \resumeItemListStart
-%    \item {About work}
-%    \item {About Work}
-%    \resumeItemListEnd
-    
-    
-    % \item {More work done } .....
+    \resumeSubheading
+      {Xi'an Jiaotong University}{Xi'an, China}
+      {Undergraduate Researcher}{2020 -- 2021}
+      \resumeItemListStart
+        \item {Virtual screening and MD simulations; QSAR/ML modeling for biological and chemical datasets.}
+      \resumeItemListEnd
 
     
   
@@ -233,50 +249,43 @@ This CV is automatically generated and deployed using the \href{https://github.c
 %-----------PROJECTS-----------------
 \section{\textbf{Projects}}
 \resumeSubHeadingListStart
-    
     \resumeProject
-      {Project Name} %Project Name
-      {Course or faculty} %Project Name, Location Name
-      {Mar 2021 - Apr 2021} %Event Dates
-      {\href{Github Link}{\textbf{Github}}} %Website
+      {MolBlender} {Unified molecular representation generation (1D--4D) with API/CLI} {2023 -- Now} {\textbf{}}
       \resumeItemListStart
-        \item {About it}
-        \item {About it}
+        \item {Integrates RDKit/DeepChem/Uni-Mol/ESM and standardizes features for ML screening.}
       \resumeItemListEnd
-    
-     \vspace{-1mm}
-     
+
     \resumeProject
-      {Project Name} %Project Name
-      {Course or faculty} %Project Name, Location Name
-      {Mar 2021 - Apr 2021} %Event Dates
-      {\href{Github Link}{\textbf{Github}}} %Website
+      {FEbuilder} {Automated FEP setup platform} {2022 -- Now} {\textbf{}}
       \resumeItemListStart
-        \item {About it}
-        \item {About it}
+        \item {Hybrid topology construction and NAMD/CHARMM input generation for RBFE calculations.}
       \resumeItemListEnd
-    
-     
-    
-   
-      
+
+    \resumeProject
+      {PRISM} {Integrated protein--ligand MD setup and analysis (GROMACS)} {2024 -- Now} {\textbf{}}
+      \resumeItemListStart
+        \item {Automated protocols with PMF/MM-PBSA/REST2 and trajectory analytics.}
+      \resumeItemListEnd
 \resumeSubHeadingListEnd
 \vspace{-7.5mm}
 
 \section{\textbf{Technical Skills}}
  \resumeHeadingSkillStart
-  \resumeSubItem{Programming Languages} % Category
-    { C/C++, Python}
+  \resumeSubItem{Methods} % Category
+    {Molecular dynamics (AA/CG), enhanced sampling, FEP, umbrella sampling, docking/virtual screening, QSAR/ML}
     
     %\vspace{-0.5mm}
     
- \resumeSubItem{Tools and Frameworks} % Category
-    {Jupyter, Visual Studio \& Figma} % Skills
+ \resumeSubItem{Software} % Category
+    {GROMACS, NAMD, AMBER, VMD, ChimeraX, MDAnalysis, RDKit, smina}
     
     %\vspace{-0.5mm}
     
- \resumeSubItem{Operating Systems} % Category
-    {Windows, Linux \& Android} % Skills
+ \resumeSubItem{Programming} % Category
+    {Python (NumPy, Pandas, scikit-learn), Bash, \LaTeX, Git, Linux/HPC workflows}
+    
+ \resumeSubItem{Web} % Category
+    {Scientific website building and maintenance (Institution of Quantitative Biology, Zhejiang University)}
     
     %\vspace{-0.5mm}
     
@@ -285,6 +294,7 @@ This CV is automatically generated and deployed using the \href{https://github.c
 
 \vspace{-1.5mm}
 
+\iffalse
 \section{\textbf{Key courses taken}}
 \resumeHeadingSkillStart
  \resumeSubItem{CSE \& Maths} % Category
@@ -297,7 +307,9 @@ This CV is automatically generated and deployed using the \href{https://github.c
 \resumeHeadingSkillEnd
 
 \vspace{-1mm}
+\fi
 %---------------CERTIFICATIONS-------------------
+\iffalse
 \section{\textbf{Certifications}}
     \resumeItemListStart
         \item {\href{paste link here}{\textbf{ Certificate Name}}}
@@ -308,6 +320,7 @@ This CV is automatically generated and deployed using the \href{https://github.c
         {Certifying Institution Name} %Certifying Authority
     \resumeItemListEnd
 \vspace{-4mm}
+\fi
 
 %-----------TRAINING-----------------
 \iffalse
@@ -323,6 +336,7 @@ This CV is automatically generated and deployed using the \href{https://github.c
     \resumeSubHeadingListEnd
 \fi
 
+\iffalse
 \section{\textbf{Positions of Responsibility}}
 \vspace{-0.4mm}
 \resumeSubHeadingListStart
@@ -334,8 +348,10 @@ This CV is automatically generated and deployed using the \href{https://github.c
     {2019} %Tenure Period
 \resumeSubHeadingListEnd
 \vspace{-4mm}
+\fi
 
 
+\iffalse
 \section{\textbf{Miscellaneous}}
 \vspace{-0.1mm}
 \resumeSubHeadingListStart
@@ -348,6 +364,7 @@ This CV is automatically generated and deployed using the \href{https://github.c
     {2021} %Event Year
 \vspace{-0.1mm}
 \resumeSubHeadingListEnd
+\fi
 %-------------------------------------------
 \vfill
 \center{\footnotesize Last updated: \today}

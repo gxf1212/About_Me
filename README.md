@@ -35,7 +35,7 @@ About_Me/
 For a detailed list of my publications and research projects, please refer to the [my_publications](CV/my_publications/) directory, which includes:
 
 - **Journal Articles**: Peer-reviewed publications in computational biophysics and drug design
-- **Software Projects**: Open-source tools including [PolyglotMol](https://github.com/gxf1212/PolyglotMol) and [FEbuilder](https://github.com/gxf1212/FEbuilder)
+- **Software Projects**: Open-source tools including [MolBlender](https://github.com/gxf1212/MolBlender) and [FEbuilder](https://github.com/gxf1212/FEbuilder)
 - **Conference Presentations**: Posters and talks at scientific conferences
 - **Technical Reports**: In-depth research summaries and methodologies
 

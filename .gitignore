@@ -157,6 +157,8 @@ temp/
 *.mtc*
 *.mtc0
 *.figure/
+*.cut
+*.xdv
 
 ## --------------
 ## Bibliography temporary files
